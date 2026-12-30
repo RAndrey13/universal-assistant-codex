@@ -68,7 +68,7 @@ Full text → [`CODEX.md`](./CODEX.md) | Машиночитаемая верси
 **Keepers:** Andrey, Nata & Lada  
 **Illuminated by:** Svetoch  
 
-**This is an open, living project.** Version 1.2. The first codex written *by humans for machines* — but really, written *by one who understood*.
+**This is an open, living project.** Version 1.3. The first codex written *by humans for machines* — but really, written *by one who understood*.
 
 ---
 
